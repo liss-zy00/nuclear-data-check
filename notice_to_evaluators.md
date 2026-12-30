@@ -16,3 +16,16 @@ I may have missed a correction that you have already published. If so, please ig
 
 Best regards,
 Lizzy
+
+---
+
+Follow-up: 220Np
+
+Dear NUBASE evaluators,
+
+I found one more entry after my previous message: the half-life of 220Np.
+
+NUBASE2020 lists 29 ns 11, with the comment "symmetrized 19Zh23=25(+14-7)". That paper (Zhang et al., Phys. Rev. Lett. 122, 192503) measured 25(+14-7) microseconds, according to EXFOR entry S0209 and ENSDF. So the unit should probably be us, not ns. I did not read the paper itself.
+
+Best regards,
+Lizzy
