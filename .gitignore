@@ -1,0 +1,8 @@
+*
+!.gitignore
+!README.md
+!aviso_nubase.md
+!*.py
+!alfa_par_par.csv
+!varre.csv
+!duas_tabelas.csv
