@@ -1,8 +1,12 @@
 *
 !.gitignore
 !README.md
-!aviso_nubase.md
-!*.py
-!alfa_par_par.csv
-!varre.csv
-!duas_tabelas.csv
+!LICENSE
+!CITATION.cff
+!code/
+!code/*.py
+!code/*.sh
+!results/
+!results/*.csv
+!results/*.png
+!notice_to_evaluators.md

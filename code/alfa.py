@@ -32,7 +32,7 @@ e['sig']=e.dif/np.sqrt(e.err**2+(1.4826*(e.dif-e.dif.median()).abs().median())**
 e['nome']=e.A.astype(str)+e.symbol
 e['corte']=e['ENSDFpublicationcut-off']
 print('nucleos',len(e),'dispersao local',round(1.4826*(e.dif-e.dif.median()).abs().median(),3))
-e.to_csv('alfa_par_par.csv',index=False)
+e.to_csv('results/alpha_even_even.csv',index=False)
 c=['nome','z','n','Q','uQ','half_life','unc_hl','unit_hl','br','ub','res','dif','err','sig','corte']
 pd.set_option('display.width',250)
 print(e.reindex(e.sig.abs().sort_values(ascending=False).index)[c].head(35).round(3).to_string(index=False))

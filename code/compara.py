@@ -27,7 +27,7 @@ for k in '123':
 t['a_en']=br; t['ua_en']=ub; t['T_en']=pd.to_numeric(t.half_life_sec,errors='coerce'); t['uT_en']=pd.to_numeric(t.unc_hls,errors='coerce')
 t['ano_en']=t['ENSDFpublicationcut-off'].astype(str).str[-4:]
 x=n.merge(t[['A','z','T_en','uT_en','operator_hl','a_en','ua_en','ano_en']],on=['A','z'])
-x.to_csv('duas_tabelas.csv',index=False)
+x.to_csv('results/alpha_two_tables.csv',index=False)
 if __name__=='__main__':
     pd.set_option('display.width',230)
     h=x[(x.T_nb>0)&(x.T_en>0)&~x.lim_nb&x.operator_hl.isna()].copy()

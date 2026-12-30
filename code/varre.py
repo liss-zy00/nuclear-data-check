@@ -37,7 +37,7 @@ for r in e.itertuples(index=False):
         md=str(vals[cols.index('decay_'+i)]).strip(); v=num(vals[cols.index(f'decay_{i}_%')]); uv=num(vals[cols.index('unc_'+i)])
         b=br.get(M.get(md,md))
         if v>0 and b: rows.append((nm,M.get(md,md),v,uv,b[0],b[1],raw[:90]))
-t=pd.DataFrame(rows,columns='nome modo iaea u_iaea nubase u_nubase linha'.split()); t['razao']=t.nubase/t.iaea; t.to_csv('varre.csv',index=False)
+t=pd.DataFrame(rows,columns='nome modo iaea u_iaea nubase u_nubase linha'.split()); t['razao']=t.nubase/t.iaea; t.to_csv('results/all_comparisons.csv',index=False)
 lg=np.log10(t.razao); print('comparacoes',len(t))
 vir=t[(abs(lg)>.7)&(abs(lg-lg.round())<.035)]
 pd.set_option('display.width',240,'display.max_colwidth',70)

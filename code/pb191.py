@@ -1,6 +1,6 @@
 """Pb-191 contra os vizinhos par-par Pb-190 e Pb-192: interpola log T_alfa em 1/sqrt(Q), sem usar a UDL."""
 import numpy as np,pandas as pd
-x=pd.read_csv('duas_tabelas.csv'); t=pd.read_csv('dados/ground_states.csv',low_memory=False); t['A']=t.z+t.n; t['Q']=pd.to_numeric(t.qa,errors='coerce')/1000; t['uQ']=pd.to_numeric(t.unc_qa,errors='coerce')/1000
+x=pd.read_csv('results/alpha_two_tables.csv'); t=pd.read_csv('dados/ground_states.csv',low_memory=False); t['A']=t.z+t.n; t['Q']=pd.to_numeric(t.qa,errors='coerce')/1000; t['uQ']=pd.to_numeric(t.unc_qa,errors='coerce')/1000
 x=x[x.z==82].merge(t[['A','z','Q','uQ']],on=['A','z']).set_index('A')
 print(x.loc[[188,189,190,191,192,194],['T_en','a_en','ua_en','ano_en','T_nb','a_nb','ua_nb','Q','uQ']])
 for tab in ('en','nb'):
