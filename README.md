@@ -8,7 +8,7 @@ and then goes back to the cited papers for the entries that stand out.
 
 ## Findings
 
-All five were reported to the NUBASE evaluators on 30 December 2026. They answered on 31 December. The last column is what the
+All five were reported to the NUBASE evaluators on 30 December 2026. They answered on 31 December and said that ¹⁹¹Pb and ²⁶⁴Hs will be corrected in the data file (the published PDF cannot be changed). The last column is what the
 NUBASE2026 file (`nubase.mas26`, downloaded on 31 December 2026) says.
 
 | Nuclide | NUBASE2020 says | Should be | Evidence | NUBASE2026 |
@@ -26,7 +26,7 @@ energy conservation, using NUBASE's own masses.
 
 ### In NUBASE2026
 
-**Five β-delayed neutron branches have a value although the decay has no energy to happen**, using the masses in the same file:
+**Five β-delayed neutron branches have a value although the decay has no energy to happen: they are converted upper limits**, using the masses in the same file:
 
 | Nuclide | Listed | Energy available |
 |---|---|---|
@@ -36,8 +36,11 @@ energy conservation, using NUBASE's own masses.
 | ¹⁶⁸Gd | 0.40(23) % | −359 keV |
 | ¹⁰⁸Mo | 0.25(14) % | −69(12) keV |
 
-They look like upper limits turned into values. ¹⁰⁸Mo was "< 0.5" in NUBASE2020, and dozens of other limits became half their size
-in the new file, with an error of about 0.29 times the limit. **If you use NUBASE2026, check whether a small branch with an error near 58 % of its value is a measurement or a limit.**
+These are upper limits, not measurements, and this is not a slip. When we asked, the evaluators explained (31 December 2026) that NUBASE converts limits to values
+by assuming a uniform probability between zero and the limit, as described on page 120001-14 of the NUBASE2026 paper, which gives the original limit in a comment.
+¹⁰⁸Mo, for example, was "< 0.5" in NUBASE2020 and is now 0.25(14): half the limit, with an error of 0.29 times the limit.
+
+**The plain-text file does not mark these converted values.** If you use it, a small branch with an error near 58 % of its value may be a limit, so check the paper's table. Here the energies say the true value is zero.
 The original papers of these five were not read.
 
 **In ENSDF / the IAEA file:** ¹⁷²Os and ¹⁹¹Pb still carry older α branches; the ¹¹³I α branch looks like a fraction
