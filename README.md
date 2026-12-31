@@ -35,7 +35,6 @@ read as a percentage; the downloaded file drops "<" signs, so some limits look l
 | Any nuclide, NUBASE next to ENSDF (5 988 comparisons) | [`results/all_comparisons.csv`](results/all_comparisons.csv) |
 | α branches and half-lives in both tables | [`results/alpha_two_tables.csv`](results/alpha_two_tables.csv) |
 | Fit of the α tunnelling law, 207 even-even nuclides | [`results/alpha_even_even.csv`](results/alpha_even_even.csv) |
-| The message sent to the evaluators | [`notice_to_evaluators.md`](notice_to_evaluators.md) |
 
 Columns of `all_comparisons.csv`: `nome` nuclide, `modo` quantity (`meia-vida` = half-life in seconds, otherwise the
 decay mode in %), `iaea`, `nubase` values, `u_` uncertainties, `linha` the NUBASE text, `razao` NUBASE / IAEA.
