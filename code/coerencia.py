@@ -5,7 +5,7 @@ SYM='n H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni
 Zd={s:i for i,s in enumerate(SYM)}
 f=lambda s:float(s.replace('#','')) if s.strip() else np.nan
 N={}
-for L in open('dados/nubase2020.txt',encoding='latin-1'):
+for L in open((sys.argv[1] if len(sys.argv)>1 else 'dados/nubase2020.txt'),encoding='latin-1'):
     if L[0]=='#': continue
     L=L.rstrip('\n').ljust(210)
     A,z,i=int(L[:3]),int(L[4:7]),L[7]
